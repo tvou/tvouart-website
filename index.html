@@ -192,7 +192,32 @@ nav#bottomMenu a:hover {
 }
 
 
-  @media(max-width:600px){nav#bottomMenu a{font-size:.8rem;letter-spacing:0;padding:12px 0}} body{padding-bottom:48px}</style>
+  @media(max-width:600px){nav#bottomMenu a{font-size:.8rem;letter-spacing:0;padding:12px 0}} body{padding-bottom:48px}
+#voyage-feature {margin: 54px auto 0; background: #10213b; color: white;}
+#voyage-feature [hidden] {display: none !important;}
+.feature-layout {max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: center; gap: clamp(1rem, 5vw, 5rem); padding: clamp(1rem, 4vw, 3.5rem);}
+.feature-art {position: relative; min-width: 0;}
+.feature-slide {position: relative; width: min(100%, 540px); margin: 0 auto; }
+.feature-slide img {display: block; width: 100%; height: auto; aspect-ratio: 7 / 8; object-fit: contain;}
+.feature-slide figcaption {margin-top:.6rem; font-size: .95rem; line-height: 1.45;}
+.feature-slide figcaption span, #feature-caption span {display: block; margin-top: .35rem;}
+.feature-image-button {position: absolute; inset: 0; width: 100%; background: transparent; border: 0; cursor: pointer;}
+.feature-kicker {font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; }
+.feature-copy {min-width: 0; }
+.feature-copy p, .feature-copy h2 {margin-left: 0; margin-right: 0;}
+.feature-copy h2 {font-size: clamp(2rem, 5vw, 4rem); line-height: 1; margin-top: .5rem; margin-bottom: 1rem;}
+.feature-intro {font-size: 1rem; line-height: 1.45;}
+.feature-detail p {margin: 0; line-height: 1.45; font-size: .98rem; }
+.feature-controls {display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: 1rem 0 .85rem; }
+.feature-controls button {min-height: 44px; min-width: 44px; border: 1px solid #a9b6ca; border-radius: 4px; background: transparent; color: inherit; padding: .25rem .65rem; font: inherit; font-size: .87rem; cursor: pointer;}
+.feature-controls button:hover, .feature-controls button[aria-expanded="true"] {background: #fff; color: #10213b;}
+#voyage-feature :focus-visible {outline: 3px solid #ffc969; outline-offset: 4px;}
+.feature-count {font-size: .8rem; min-width: 2.5rem; text-align: center; font-variant-numeric: tabular-nums;}
+.feature-link {color: #fff; font-size: .95rem; display: inline-block; padding: .35rem 0;}
+.feature-announcer {position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0;}
+@media (min-width: 701px) {.feature-detail {min-height: 7rem;}}
+@media (max-width: 700px) {.feature-layout {grid-template-columns: 1fr; gap: .5rem;}.feature-copy h2 {margin-bottom: .65rem;}.feature-kicker {margin-top: .6rem;}}
+</style>
 </head>
 <body>
 
@@ -200,9 +225,50 @@ nav#bottomMenu a:hover {
   <h1>TVOU</h1>
 </div>
 
-<div id="hero">
-    <img src="assets/5ee76b048bf7264d.jpg">
-</div>
+<section id="voyage-feature" aria-label="A Grandma’s Voyage image carousel">
+  <div class="feature-layout">
+    <div class="feature-art" id="feature-art">
+      <figure class="feature-slide">
+        <img src="assets/grandmas-voyage/original-artwork.jpg" alt="Ink drawing of Saleaumua’s church and fale, an outrigger canoe, tapa patterns, and the letters LA." width="1344" height="1536" fetchpriority="high" decoding="async">
+        <figcaption><strong>A Grandma’s Voyage</strong><span>The original drawing traces Puka Nacua’s grandmother’s journey from Saleaumua, Sāmoa, to Los Angeles. A church, a fale, an outrigger, and a wave of tapa patterns carry the story.</span></figcaption>
+      </figure>
+      <figure class="feature-slide" hidden>
+        <img src="assets/grandmas-voyage/son-of-a-village.jpg" alt="Puka Nacua in his Rams helmet beside a Samoan fale and a close-up of a white cleat." width="1344" height="1536" loading="lazy" decoding="async">
+        <figcaption><strong>Son of a Village</strong><span>Puka’s portrait sits alongside a Samoan fale and the custom cleat. The poster brings the village that shaped his family into the same frame as his life in football.</span></figcaption>
+      </figure>
+      <figure class="feature-slide" hidden>
+        <img src="assets/grandmas-voyage/white-sunday.jpg" alt="White cleats and Toyota Tundra wrap studies with the words Inspired by White Sunday." width="1344" height="1536" loading="lazy" decoding="async">
+        <figcaption><strong>Inspired by White Sunday</strong><span>White Sunday informed the white-on-white treatment. The drawing’s lines reappear on the cleats and in the Toyota Tundra wrap study.</span></figcaption>
+      </figure>
+      <figure class="feature-slide" hidden>
+        <img src="assets/grandmas-voyage/my-cause-my-cleats.jpg" alt="Puka Nacua in Rams uniform with white cleats arranged against woven material." width="1344" height="1536" loading="lazy" decoding="async">
+        <figcaption><strong>My Cause My Cleats</strong><span>The family story became a set of custom cleats for the NFL’s My Cause My Cleats campaign, supporting the Polynesian Football Hall of Fame.</span></figcaption>
+      </figure>
+      <figure class="feature-slide" hidden>
+        <img src="assets/grandmas-voyage/cleat-detail.jpg" alt="White cleats suspended over a blue illustration showing Saleaumua and the letters LA." width="1344" height="1536" loading="lazy" decoding="async">
+        <figcaption><strong>From Drawing to Cleat</strong><span>The white cleats hang against the original pattern work in blue. Look for Saleaumua and Los Angeles, the two places the drawing connects.</span></figcaption>
+      </figure>
+      <button class="feature-image-button" type="button" aria-controls="feature-caption" aria-expanded="false" aria-label="Show image caption" hidden></button>
+    </div>
+    <div class="feature-copy">
+      <p class="feature-kicker">TVOU Studio × Puka Nacua</p>
+      <h2>A Grandma’s Voyage</h2>
+      <p class="feature-intro">A family story carried from Saleaumua to Los Angeles.</p>
+      <div class="feature-detail">
+        <p id="feature-caption" hidden></p>
+      </div>
+      <div class="feature-controls" hidden>
+        <button class="feature-prev" type="button" aria-label="Previous image">←</button>
+        <span class="feature-count" aria-hidden="true"></span>
+        <button class="feature-next" type="button" aria-label="Next image">→</button>
+        <button class="feature-caption-button" type="button" aria-controls="feature-caption" aria-expanded="false">Caption</button>
+        <button class="feature-play" type="button">Pause</button>
+      </div>
+      <p class="feature-announcer" aria-live="polite"></p>
+      <a class="feature-link" href="voyages/#grandmas-voyage">Read the voyage</a>
+    </div>
+  </div>
+</section>
 
 <nav id="bottomMenu">
   <a href="./">Home</a>
@@ -340,6 +406,99 @@ nav#bottomMenu a:hover {
 </div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox-plus-jquery.js"></script>
+<script>
+(() => {
+  const root = document.getElementById('voyage-feature');
+  const art = root.querySelector('.feature-art');
+  const slides = [...root.querySelectorAll('.feature-slide')];
+  const controls = root.querySelector('.feature-controls');
+  const caption = root.querySelector('#feature-caption');
+  const captionButton = root.querySelector('.feature-caption-button');
+  const posterButton = root.querySelector('.feature-image-button');
+  const play = root.querySelector('.feature-play');
+  const status = root.querySelector('.feature-announcer');
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  const hasHover = matchMedia('(any-hover: hover)');
+  const queue = slides.slice(1);
+  for (let i = queue.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [queue[i], queue[j]] = [queue[j], queue[i]];
+  }
+  queue.unshift(slides[0]);
+  let slide = 0, timer, pinned = false, hoveringArt = false, hovering = false;
+  let paused = motion.matches, focused = false, inView = true;
+  function reveal() {
+    const visible = pinned || hoveringArt;
+    caption.hidden = !visible;
+    [captionButton, posterButton].forEach(button => button.setAttribute('aria-expanded', String(visible)));
+    posterButton.setAttribute('aria-label', pinned ? 'Unpin image caption' : 'Show image caption');
+  }
+  function render(announce = false) {
+    slides.forEach(figure => {
+      figure.hidden = figure !== queue[slide];
+      figure.querySelector('figcaption').hidden = true;
+    });
+    const current = queue[slide].querySelector('figcaption');
+    caption.replaceChildren(...Array.from(current.children, node => node.cloneNode(true)));
+    root.querySelector('.feature-count').textContent = (slide + 1) + ' / ' + queue.length;
+    if (announce) status.textContent = 'Image ' + (slide + 1) + ' of ' + queue.length + ': ' + current.querySelector('strong').textContent;
+    reveal();
+  }
+  function schedule() {
+    clearTimeout(timer);
+    if (paused || pinned || hovering || focused || document.hidden || !inView) return;
+    timer = setTimeout(() => move(1, false), 6500);
+  }
+  function move(step, announce = true) {
+    slide = (slide + step + queue.length) % queue.length;
+    render(announce);
+    schedule();
+  }
+  function toggleCaption() {
+    pinned = !pinned;
+    reveal();
+    if (pinned) status.textContent = caption.textContent;
+    schedule();
+  }
+  function updatePlay() {
+    play.textContent = paused ? 'Play' : 'Pause';
+    play.setAttribute('aria-label', paused ? 'Start image rotation' : 'Pause image rotation');
+    schedule();
+  }
+  [captionButton, posterButton].forEach(button => button.addEventListener('click', toggleCaption));
+  root.querySelector('.feature-prev').addEventListener('click', () => move(-1));
+  root.querySelector('.feature-next').addEventListener('click', () => move(1));
+  play.addEventListener('click', () => { paused = !paused; updatePlay(); });
+  art.addEventListener('pointerenter', event => {
+    if (!hasHover.matches || event.pointerType === 'touch') return;
+    hoveringArt = true; reveal();
+  });
+  art.addEventListener('pointerleave', () => { hoveringArt = false; reveal(); });
+  root.addEventListener('pointerenter', event => {
+    if (!hasHover.matches || event.pointerType === 'touch') return;
+    hovering = true; schedule();
+  });
+  root.addEventListener('pointerleave', () => { hovering = false; schedule(); });
+  root.addEventListener('focusin', () => { focused = true; schedule(); });
+  root.addEventListener('focusout', event => { focused = root.contains(event.relatedTarget); schedule(); });
+  root.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && pinned) { pinned = false; reveal(); schedule(); }
+    if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
+      event.preventDefault();
+      move(event.key === 'ArrowLeft' ? -1 : 1);
+    }
+  });
+  motion.addEventListener('change', () => { paused = motion.matches; updatePlay(); });
+  document.addEventListener('visibilitychange', schedule);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => { inView = entry.isIntersecting; schedule(); }).observe(root);
+  }
+  controls.hidden = false;
+  posterButton.hidden = false;
+  render();
+  updatePlay();
+})();
+</script>
 </body>
 
     
